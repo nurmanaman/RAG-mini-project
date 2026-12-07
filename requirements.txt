@@ -1,0 +1,13 @@
+pypdf
+transformers
+sentence-transformers
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-qdrant
+langchain-openai
+qdrant-client
+openai
+pydantic>=2,<3
+python-dotenv
+gradio==6.5.1
